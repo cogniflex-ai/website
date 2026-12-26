@@ -1,6 +1,6 @@
 # Cogniflex website
 
-The future website of Cogniflex. **It is not functional yet**: the project is set up, but the only page is a placeholder. For now, use the [browser extension](../README.md#browser-extension) or the [API](../README.md#api).
+The future website of Cogniflex. **It is not functional yet**: the project is set up, but the only page is a placeholder. For now, use the [browser extension](https://github.com/cogniflex-ai/extension) or the [service API](https://github.com/cogniflex-ai/service).
 
 ## Planned
 
@@ -14,7 +14,6 @@ The future website of Cogniflex. **It is not functional yet**: the project is se
 You need Node 24 and yarn 1.
 
 ```bash
-cd frontend
 yarn install
 yarn dev          # development server
 yarn build        # type check and production build in dist/

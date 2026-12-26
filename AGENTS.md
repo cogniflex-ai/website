@@ -1,12 +1,11 @@
-# frontend/AGENTS.md
+# AGENTS.md
 
 Cogniflex website: landing page and manual analysis. Only an empty Vite app exists so far - no API
-integration, no Docker setup. Read the root `AGENTS.md` first.
+integration, no Docker setup. `CLAUDE.md` is a symlink to this file.
 
 ## Commands
 
 ```bash
-cd frontend
 nvm use                 # Node 24
 yarn install            # yarn v1 only, never npm/pnpm
 yarn dev                # Vite dev server
@@ -31,5 +30,12 @@ yarn ts:check           # type check only
 
 ## Checks before pushing
 
-`yarn lint && yarn format:check && yarn build` must pass.
+`yarn lint && yarn format:check && yarn build` must pass. Compare the diff with `REVIEW.md`.
+
+## Git workflow
+
+Never commit to `master` or `dev` directly. Branch from fresh `dev` as
+`<prefix>/<short-kebab-description>` (`feature/`, `fix/`, `refactor/`, `chore/`, `docs/`) and open a
+PR into `dev`. Keep commits small, imperative, capitalized, <= 50 chars. Never commit secrets,
+`.env`, or build output, and never log analyzed content.
 

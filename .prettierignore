@@ -12,3 +12,8 @@ out
 *.map
 package-lock.json
 yarn.lock
+README.md
+AGENTS.md
+REVIEW.md
+LICENSE
+.github
